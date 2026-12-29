@@ -54,3 +54,9 @@ test('a set the site words in part keeps its words and takes the built in words 
     }
   }
 });
+test('free introductions qualify availability in every language', () => {
+  const qualifiers = ['when available', 'selon la disponibilité', 'כאשר תשובות חינמיות זמינות', 'عندما تتوفر الإجابات المجانية', '免费回答可用时'];
+  for (const phrase of qualifiers) {
+    assert.ok(Object.values(builtInWebMessages).some(copy => copy.free.intro.includes(phrase)), phrase);
+  }
+});

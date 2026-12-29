@@ -93,7 +93,7 @@ const en: WebAccountWords = {
     failed: 'TensorPass did not send its plans. Try again.',
   },
   free: {
-    intro: 'This site answers your first few questions for free, with no sign in. Free AI models write the answers, '
+    intro: 'This site can answer your first few questions for free when available, with no sign in. Free AI models write the answers, '
       + 'and their providers may use your question for training.',
     left: '{count} free answers left on this site',
     leftOne: '1 free answer left on this site',
@@ -135,7 +135,7 @@ const fr: WebAccountWords = {
     failed: 'TensorPass n\'a pas envoyé ses abonnements. Réessayez.',
   },
   free: {
-    intro: 'Ce site répond gratuitement à vos premières questions, sans connexion. Des modèles d\'IA gratuits rédigent '
+    intro: 'Ce site peut répondre gratuitement à vos premières questions selon la disponibilité, sans connexion. Des modèles d\'IA gratuits rédigent '
       + 'les réponses, et leurs fournisseurs peuvent utiliser votre question pour entraîner leurs modèles.',
     left: 'Encore {count} réponses gratuites sur ce site',
     leftOne: 'Encore 1 réponse gratuite sur ce site',
@@ -176,7 +176,7 @@ const he: WebAccountWords = {
     failed: 'TensorPass לא שלח את המנויים. נסו שוב.',
   },
   free: {
-    intro: 'האתר הזה עונה בחינם על השאלות הראשונות שלכם, בלי להתחבר. מודלים חינמיים של בינה מלאכותית כותבים את '
+    intro: 'האתר הזה יכול לענות בחינם על השאלות הראשונות שלכם כאשר תשובות חינמיות זמינות, בלי להתחבר. מודלים חינמיים של בינה מלאכותית כותבים את '
       + 'התשובות, והספקים שלהם עשויים להשתמש בשאלה שלכם לאימון המודלים שלהם.',
     left: 'נותרו {count} תשובות חינמיות באתר הזה',
     leftOne: 'נותרה תשובה חינמית אחת באתר הזה',
@@ -217,7 +217,7 @@ const ar: WebAccountWords = {
     failed: 'لم يرسل TensorPass اشتراكاته. أعد المحاولة.',
   },
   free: {
-    intro: 'يجيب هذا الموقع مجانًا عن أسئلتك الأولى، دون تسجيل الدخول. تكتب الإجابات نماذج ذكاء اصطناعي مجانية، وقد '
+    intro: 'يجيب هذا الموقع مجانًا عن أسئلتك الأولى عندما تتوفر الإجابات المجانية، دون تسجيل الدخول. تكتب الإجابات نماذج ذكاء اصطناعي مجانية، وقد '
       + 'يستخدم مزوّدوها سؤالك في تدريب نماذجهم.',
     left: 'تبقّى لك {count} من الإجابات المجانية على هذا الموقع',
     leftOne: 'تبقّت لك إجابة مجانية واحدة على هذا الموقع',
@@ -256,7 +256,7 @@ const zh: WebAccountWords = {
     failed: 'TensorPass 没有发送订阅信息。请重试。',
   },
   free: {
-    intro: '本网站免费回答你的前几个问题，无需登录。回答由免费的 AI 模型撰写，其提供商可能会将你的问题用于训练模型。',
+    intro: '免费回答可用时，本网站可免费回答你的前几个问题，无需登录。回答由免费的 AI 模型撰写，其提供商可能会将你的问题用于训练模型。',
     left: '本网站还剩 {count} 个免费回答',
     leftOne: '本网站还剩 1 个免费回答',
     title: '继续这段对话',
